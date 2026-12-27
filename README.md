@@ -13,6 +13,8 @@ The dashboard is an exploratory benchmarking and decision-support tool. It helps
 
 **The analysis does not establish causality and should not be used as a stand-alone basis for allocating public reform budgets.**
 
+**Live demo:** https://shh-keep-ones-cool.github.io/hackathon/
+
 ## 2. Research question
 
 **Which PCI sub-index should provinces and cities prioritize investigating to support private-sector development?**
