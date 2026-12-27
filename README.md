@@ -34,7 +34,6 @@ These frameworks are not directly equivalent. Historical associations must not b
 
 See:
 - [Limitations](docs/LIMITATIONS.md)
-- [Presentation outline](docs/PRESENTATION.md)
 - [AI use disclosure](docs/AI_USE.md)
 
 ## 4. Data sources and roles
